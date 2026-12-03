@@ -1,4 +1,4 @@
-# Informe técnico: estado actual de Zabbix 5.0.42 e hipótesis de trabajo
+# Informe técnico: estado actual de Zabbix 5.0.42 
 
 Fecha: 03/12/2026. Detalle completo en `PLAN_MIGRACION_ZABBIX_v5.md`.
 
