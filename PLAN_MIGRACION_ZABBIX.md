@@ -1,5 +1,4 @@
-# Plan de migración Zabbix 5.0.42 → 8.0 — v5 (borrador técnico: matriz de decisión de arquitectura y trappers redimensionados)
-
+# Plan de migración Zabbix 5.0.42 → 8.0 
 > **Estado:** planificación. No se ha migrado nada y este documento **no autoriza operar sobre producción**. Producción se mantiene en lectura exclusiva. Documento interno: describe la arquitectura de Azure, nombres de proxies, cuentas de servicio y una URL de Grafana. No incluye credenciales, datos personales ni direcciones IP públicas.
 >
 > **Etiquetas:** **[CONFIRMADO]** dato facilitado o capturado · **[DIAGRAMA]** leído en el diagrama de arquitectura `gvp-tools-prod-001` facilitado por el usuario (no verificado en Azure) · **[DERIVADO]** cálculo sobre datos confirmados · **[DOC]** documentación oficial de Zabbix, leída por resumen de página · **[WEB]** documentación de Azure o repositorios de terceros, leída por resultado de búsqueda · **[INDICIO]** nombre o muestra · **[HIPÓTESIS]** · **[PROPUESTA]** · **[SUPUESTO]** decisión o criterio asumido a petición, a confirmar · **[PENDIENTE]** dato o decisión que falta.
