@@ -1,14 +1,13 @@
-# Plan de migración Zabbix 5.0.42 → 8.0 — v2 (borrador técnico condicionado)
+# Plan de migración Zabbix 5.0.42 → 8.0 — v2 (borrador técnico)
 
 > **Estado:** planificación. No se ha migrado nada y este documento **no autoriza operar sobre producción**. Producción se mantiene en lectura exclusiva. Documento interno: contiene nombres de proxies, cuentas de servicio y una URL de Grafana procedentes del dossier; no se incluyen credenciales ni datos personales.
 >
 > **Etiquetas:** **[CONFIRMADO]** dato facilitado o capturado · **[DERIVADO]** cálculo sobre datos confirmados · **[INDICIO]** nombre o muestra · **[HIPÓTESIS]** · **[PROPUESTA]** · **[PENDIENTE]** dato o decisión que falta.
 >
-> **Fuentes oficiales:** los datos de Zabbix 7.x/8.0 se contrastaron con la documentación oficial leyendo resúmenes de cada página (no el texto literal completo). Todo dato técnico de esas fuentes va marcado **[DOC]** y debe verificarse contra la página antes de fijar arquitectura o compras. Enlaces en la sección 18.
 
 ## 1. Resumen y estado
 
-**Decisión de enfoque [PROPUESTA]:** Zabbix 8.0 nuevo e independiente en Azure, con migración por lotes de hosts y convivencia controlada. Es una preferencia de reducción de riesgo, no una prohibición del in-place. Entorno grande (7.559 hosts, ~994 mil items, ~1,07 M triggers) y servicios críticos de streaming.
+**Decisión de enfoque [PROPUESTA]:** Zabbix 8.0 nuevo e independiente en Azure, con migración por lotes de hosts y convivencia controlada. Es una preferencia de reducción de riesgo, no una prohibición del in-place. Entorno grande **[DERIVADO]** (7.559 hosts, ~994 mil items, ~1,07 M triggers) y servicios críticos de streaming.
 
 **Lo que más condiciona el plan (por orden de impacto):**
 
